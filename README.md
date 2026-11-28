@@ -2,4 +2,4 @@
 
 Compiled demo for personal, non-commercial evaluation under LICENSE.txt. Not an open-source release. Third-party components retain their own terms; see THIRD-PARTY-NOTICES.txt.
 
-Game version: 58527c8 (main)
+Game version: 583ebf4 (main)
